@@ -12,6 +12,7 @@ D:\sdp\backend\src\main\java\com\example\backend\service\UserService.java
 D:\sdp\backend\src\main\java\com\example\backend\model\Cart.java
 D:\sdp\backend\src\main\java\com\example\backend\model\Category.java
 D:\sdp\backend\src\main\java\com\example\backend\model\User.java
+D:\sdp\backend\src\main\java\com\example\backend\security\JwtAuthenticationFilter.java
 D:\sdp\backend\src\main\java\com\example\backend\model\OrderItem.java
 D:\sdp\backend\src\main\java\com\example\backend\controller\ProductController.java
 D:\sdp\backend\src\main\java\com\example\backend\model\CartItem.java

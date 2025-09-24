@@ -1,6 +1,3 @@
-# Node modules
-node_modules/
-
 # Logs
 logs
 *.log
@@ -8,48 +5,26 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
+node_modules
+dist
+dist-ssr
+*.local
 
-# Dependency directories
-jspm_packages/
-
-# Build / output
-dist/
-build/
-.cache/
-.tmp/
-
-# Environment files
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Database files
-*.sqlite
-*.sqlite3
-*.db
-*.db-journal
-
-# Coverage
-coverage/
-
-# OS-specific
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
-Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# IDE/editor
-.vscode/
-.idea/
+.env
+.env.test
+.env.production 
+.env.local
 
-# Optional: pm2 / forever logs
-pids/
-*.pid
-*.seed
-*.pid.lock

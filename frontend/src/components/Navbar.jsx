@@ -66,7 +66,7 @@ export default function Navbar() {
             {token && <Button color="inherit" component={Link} to="/profile">Profile</Button>}
             {role === 'ROLE_ADMIN' && <Button color="inherit" component={Link} to="/admin">Admin</Button>}
             {role === 'ROLE_ADMIN' && <Button color="inherit" component={Link} to="/users">Users</Button>}
-            {token && (
+            {token && role === 'ROLE_CUSTOMER' && (
               <IconButton color="inherit" component={Link} to="/cart" aria-label="Cart">
                 <Badge color="secondary" badgeContent={cartCount} invisible={cartCount === 0}>
                   <ShoppingCartIcon />
