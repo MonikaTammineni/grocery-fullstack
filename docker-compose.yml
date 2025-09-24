@@ -149,7 +149,7 @@ services:
     container_name: mysql-db
     environment:
       MYSQL_ROOT_PASSWORD: docker
-      MYSQL_DATABASE: grocery_db
+      MYSQL_DATABASE: klustudentdb
     ports:
       - "3307:3306"
     volumes:
