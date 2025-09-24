@@ -1,0 +1,6 @@
+com\example\backend\service\CartService$CartItemResponse.class
+com\example\backend\service\OrderService.class
+com\example\backend\service\AuthService.class
+com\example\backend\service\CartService.class
+com\example\backend\service\UserService.class
+com\example\backend\service\ProductService.class
