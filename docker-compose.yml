@@ -166,7 +166,7 @@ services:
     image: hemachand0425/docker-backend:latest
     container_name: springboot
     ports:
-      - "2025:2000"
+      - "8080:2000"
     depends_on:
       mysqldb:
         condition: service_healthy
