@@ -158,7 +158,7 @@ services:
       - springboot-mysql-net
 
   backend:
-    image: hemachand0425/backend:latest
+    image: hemachand0425/docker-backend:latest
     container_name: springboot
     ports:
       - "2025:2000"
@@ -169,7 +169,7 @@ services:
       - springboot-mysql-net
 
   frontend:
-    image: hemachand0425/frontend:latest
+    image: hemachand0425/docker-frontend:latest
     container_name: react
     ports:
       - "3000:80"
